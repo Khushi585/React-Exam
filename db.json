@@ -1,0 +1,61 @@
+{
+  "posts": [
+    {
+      "id": "2",
+      "title": "React Tips",
+      "description": "Some useful tips on React.",
+      "date": "2025-11-05T10:30:00.000Z",
+      "image": "https://via.placeholder.com/600x200",
+      "category": "React",
+      "author": "guest",
+      "popularity": 12
+    },
+    {
+      "id": "a95e",
+      "title": "Watch",
+      "description": "Sonata Men's Poze Drop 6 Quartz Gun Round Dial Watch",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTNhXRgLdtnIygu_5OvOXs32ruytbEO8qPwrjB5cTmMTgLJZGifHNJHJXLeEWFKEurKyhKMXMQ0IyOoulQLQFLjI76QSCO8mpaXumtcj8gcE1Vxv_b67ySs_w",
+      "category": "General",
+      "date": "2025-11-12T06:55:14.285Z",
+      "author": "khushi",
+      "popularity": 0
+    },
+    {
+      "id": "bc5b",
+      "title": "“Why React JS Is Still the King of Frontend Development in 2025”",
+      "description": "React JS continues to dominate frontend frameworks with its component-based architecture, large community, and fast rendering. Let’s explore why developers still love it in 2025-26\n.",
+      "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c",
+      "category": "General",
+      "date": "2025-11-12T07:01:14.053Z",
+      "author": "khushi",
+      "popularity": 0
+    },
+    {
+      "id": "55b6",
+      "title": "Top 7 JavaScript Features You Should Master in ES2025",
+      "description": "From new async features to enhanced array methods, these are the latest JavaScript updates every developer must learn to stay ahead.",
+      "image": "https://images.unsplash.com/photo-1518779578993-ec3579fee39f",
+      "category": "Web Development",
+      "date": "2025-11-12T07:02:27.309Z",
+      "author": "khushi",
+      "popularity": 0
+    },
+    {
+      "id": "4cbf",
+      "title": "How to Build a Full-Stack MERN Project from Scratch",
+      "description": "Learn how to create a full-stack application using MongoDB, Express, React, and Node.js with step-by-step guidance for beginners.",
+      "image": "https://images.unsplash.com/photo-1519389950473-47ba0277781c",
+      "category": "General",
+      "date": "2025-11-12T07:03:12.701Z",
+      "author": "khushi",
+      "popularity": 0
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "khushi",
+      "password": "password"
+    }
+  ]
+}
